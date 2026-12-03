@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        input {
+            display: block;
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid gray;
+        }
+
+        .error {
+            border: 2px solid red;
+        }
+
+        #success {
+            color: green;
+        }
+
+        #errorMessage {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>User Registration</h1>
+    </header>
+
+    <main>
+        <form id="registrationForm">
+            <label>Name</label>
+            <input type="text" id="name" placeholder="Enter Name">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter Email">
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter Password">
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p id="errorMessage"></p>
+        <p id="success"></p>
+    </main>
+
+    <script src="q10.js"></script>
+</body>
+</html>

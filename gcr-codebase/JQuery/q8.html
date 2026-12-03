@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Blog Posts</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        .post {
+            padding: 12px;
+            margin: 10px;
+            border: 1px solid gray;
+        }
+
+        .highlight {
+            background: lightyellow;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Blog Management</h1>
+    </header>
+
+    <main>
+        <section>
+            <input type="text" id="postTitle" placeholder="Enter post title">
+
+            <button id="add">Add New Post</button>
+            <button id="featured">Prepend Featured Post</button>
+            <button id="remove">Remove Last Post</button>
+            <button id="tag">Add Tags</button>
+        </section>
+
+        <section id="posts">
+            <article class="post">JavaScript Basics</article>
+            <article class="post">Learning HTML</article>
+            <article class="post">CSS Tutorial</article>
+            <article class="post">Web Development</article>
+            <article class="post">jQuery Guide</article>
+        </section>
+    </main>
+
+    <script src="q8.js"></script>
+</body>
+</html>

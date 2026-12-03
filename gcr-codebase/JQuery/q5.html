@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Team Directory</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        .employee {
+            padding: 10px;
+            margin: 8px;
+            border: 1px solid gray;
+            cursor: pointer;
+        }
+
+        .highlight {
+            background: lightblue;
+        }
+
+        .contact {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Team Members Directory</h1>
+    </header>
+
+    <main>
+        <section id="team">
+            <div class="department">
+                <h2 class="dept">IT Department</h2>
+
+                <div class="manager employee">
+                    <h3>Rahul - Manager</h3>
+                    <div class="reports">
+                        <div class="employee">
+                            <p>Aman - Developer</p>
+                            <span class="contact">aman@email.com</span>
+                        </div>
+                        <div class="employee">
+                            <p>Priya - Designer</p>
+                            <span class="contact">priya@email.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="department">
+                <h2 class="dept">HR Department</h2>
+
+                <div class="manager employee">
+                    <h3>Neha - Manager</h3>
+                    <div class="reports">
+                        <div class="employee">
+                            <p>Riya - Recruiter</p>
+                            <span class="contact">riya@email.com</span>
+                        </div>
+                        <div class="employee">
+                            <p>Arjun - Executive</p>
+                            <span class="contact">arjun@email.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <button id="random">Random Employee</button>
+        <button id="collapse">Collapse Teams</button>
+        <button id="expand">Expand Teams</button>
+    </main>
+
+    <script src="q5.js"></script>
+</body>
+</html>
