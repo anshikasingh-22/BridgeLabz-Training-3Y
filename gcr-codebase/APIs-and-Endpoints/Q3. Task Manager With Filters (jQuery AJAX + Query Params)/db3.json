@@ -1,9 +1,0 @@
-{
-  "tasks": [
-    {"id": 1, "title": "Study Java", "priority": "high", "completed": false},
-    {"id": 2, "title": "Complete Assignment", "priority": "medium", "completed": false},
-    {"id": 3, "title": "Practice DSA", "priority": "low", "completed": true},
-    {"id": 4, "title": "Learn JavaScript", "priority": "high", "completed": true},
-    {"id": 5, "title": "Revise HTML", "priority": "medium", "completed": false}
-  ]
-}
